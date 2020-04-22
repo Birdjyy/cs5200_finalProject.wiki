@@ -1,12 +1,12 @@
-**#Introduction of CS5200 final project**
+**Introduction of CS5200 final project**
 
 
 
-**## Yaoyu Jin, Haolin Li, Xuyang Li**
+** Yaoyu Jin, Haolin Li, Xuyang Li**
 
 
 
-**###1. Find all student in a section teach By an instructor**
+**1. Find all student in a section teach By an instructor**
 
 
 
