@@ -10,8 +10,7 @@
 
 
 
-              log in
-to Faculty page, then use find students for faculty, input the faculty id you
+log into Faculty page, then use find students for faculty, input the faculty id you
 want to use, then click the submit.
 
 
@@ -20,8 +19,7 @@ want to use, then click the submit.
 
 
 
-              log in
-to Student page, then use find all section for student, input the id of
+log into Student page, then use find all section for student, input the id of
 student.
 
 
@@ -34,8 +32,7 @@ Then click submit
 
 
 
-              login
-in to faculty page, then use create course, input the information of a course,
+log into faculty page, then use create course, input the information of a course,
 then click submit
 
 
@@ -44,8 +41,7 @@ then click submit
 
 
 
-              login
-to admin page, then use Register Faculty, input the information of user, then
+log into admin page, then use Register Faculty, input the information of user, then
 click submit.
 
 
@@ -54,8 +50,7 @@ click submit.
 
 
 
-              login
-to admin page, then use retrieve all faculties, click Find All Faculty.
+log into admin page, then use retrieve all faculties, click Find All Faculty.
 
 
 
@@ -73,6 +68,5 @@ want to change, just write -1 in the field; then click submit
 
 
 
-              login
-to admin page, then use Remove Faculties Record or Remove Student Record, input
+log into admin page, then use Remove Faculties Record or Remove Student Record, input
 the Id of the person you want to delete, then click submit.
